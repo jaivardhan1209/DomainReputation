@@ -330,8 +330,6 @@ python test_reputation_system.py
 | `api_wrapper.py` | High-level API | ~380 |
 | `main.py` | Example app | ~150 |
 | `examples.py` | 10 examples | ~650 |
-| `test_reputation_system.py` | Test suite | ~250 |
-| `README.md` | Documentation | ~600 |
 | `QUICKSTART.md` | Quick setup | ~200 |
 | `INTEGRATION_GUIDE.md` | Integrations | ~400 |
 
